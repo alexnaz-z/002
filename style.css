@@ -694,7 +694,7 @@
   cursor: pointer;
 
   /* Base background sits underneath when ::before fades out */
-  background: linear-gradient(45deg, #ded9c7, #77734e);
+  background: linear-gradient(45deg, #fffdd0, #c2b280);
   color: #ded9c7;
   filter: drop-shadow(0 4px 8px #2b2b2b);
   overflow: hidden;
@@ -707,7 +707,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(45deg, #242817, #576420);
+  background: linear-gradient(45deg, #242817, #6f6e40); /*second is #576420*/
   opacity: 1;
   z-index: -1;
   transition: opacity 0.3s ease;
@@ -715,8 +715,8 @@
 
 /* Hover state */
 .postcard-form button:hover {
-  color: #242817;
-  /* border-color: #824e00; */
+  color: #505a29;
+  border-color: #92845b;
   transform: translateY(-5px);
   text-shadow: 0px 0px 4px #fff;
 }
