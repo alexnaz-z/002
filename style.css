@@ -809,14 +809,6 @@
     /* padding: 24px 0 0 0; */
     padding: 20px 0 0 0;
   }
-
- .postcard-form button:hover{
-        transform: translateY(0px);
-    }
-
-    .postcard-form button:active {
-        transform: scale(0.90);
-    }
 }
 
 
@@ -1289,13 +1281,6 @@ h1 span {
         text-align: center;
     }
 
-    .btn:hover{
-        transform: translateY(0px);
-    }
-
-    .btn:active {
-        transform: scale(0.90);
-    }
    
 }
 
