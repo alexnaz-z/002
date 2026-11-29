@@ -602,7 +602,7 @@
     margin: 0;
     font-family: "Amber";
     padding-right: 5px;
-    transform: rotate(-6deg) translateY(5px);
+    transform: rotate(-6deg) translateY(15px);
     z-index: 5;
     /* -webkit-text-stroke: -10px #e8e4d6; */
 }
@@ -817,9 +817,9 @@
     padding: 0 5px 0 10px;
   }
 
-  /* .head-stamp h2{
-    transform: rotate(-8deg) translateY(20px);
-  } */
+  .head-stamp h2{
+    transform: rotate(-6deg) translateY(0px);
+  }
 
   #stamp{
     height: 70px;
