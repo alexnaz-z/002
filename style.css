@@ -546,7 +546,7 @@
 /* SECTION 2 - LETTER */
 
 #section2{
-    min-height: 100vh;
+    /* min-height: 100vh; */
     background-color: #6d2708;
     padding-inline: clamp(0px, 22vw - 100px, 30%);
     justify-content: center;
@@ -573,9 +573,9 @@
     min-height: 400px;
     height: auto;
     width: 100%;
-    max-width: 900px;
+    max-width: 800px;
     overflow: hidden;
-    margin: 50px 10px 50px 10px;
+    margin: 70px 10px 70px 10px;
     padding: 25px 25px 40px 25px;
 }
 
@@ -597,12 +597,12 @@
 
 .head-stamp h2{
     color: #3a431b;
-    font-size: clamp(1.80em, 5vw, 2.80em);
+    font-size: clamp(1.70em, 5vw, 2.80em);
     text-align: center;
     margin: 0;
     font-family: "Amber";
     padding-right: 5px;
-    transform: rotate(-6deg) translateY(10px);
+    transform: rotate(-6deg) translateY(5px);
     z-index: 5;
     /* -webkit-text-stroke: -10px #e8e4d6; */
 }
@@ -812,7 +812,7 @@
   }
 
   .head-stamp{
-    margin-bottom: 50px;
+    margin-bottom: 30px;
     max-height: 70px;
     padding: 0 5px 0 10px;
   }
@@ -916,20 +916,19 @@ nav ul {
     font-family: "Lexend";
 }
 
-nav a {
+nav a{
     text-decoration: none;
-    color: #aaa;
-    /* transition: 0.2s ease; */
 }
 
 nav ul li a{
+    color: #aaa;
     display: inline-block;
-    transition: 0.2s ease;
+    transition: transform 0.3s ease, color 0.2s ease;
 }
 
 nav ul li a:hover {
     color: white;
-    transform: scale(1.05);
+    transform: scale(1.08) translateY(-2px);
 }
 
 nav ul li a:active {
