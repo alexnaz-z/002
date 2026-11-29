@@ -694,7 +694,8 @@
   cursor: pointer;
 
   /* Base background sits underneath when ::before fades out */
-  background: linear-gradient(45deg, #fffdd0, #c2b280);
+  /* background: linear-gradient(45deg, #9d825d, #e4d5b4); */
+  background: radial-gradient(circle at 50% 50%, #e4d5b4, #9d825d);
   color: #ded9c7;
   filter: drop-shadow(0 4px 8px #2b2b2b);
   overflow: hidden;
@@ -708,6 +709,7 @@
   position: absolute;
   inset: 0;
   background: linear-gradient(45deg, #242817, #6f6e40); /*second is #576420 or #6f6e40*/
+  /* background: radial-gradient(circle at 50% 50%, #6f6e40, #242817); */
   opacity: 1;
   z-index: -1;
   transition: opacity 0.3s ease;
@@ -715,10 +717,11 @@
 
 /* Hover state */
 .postcard-form button:hover {
-  color: #505a29;
-  border-color: #92845b;
+  color: #fff9eb;
+  border-color: #9d825d;
   transform: translateY(-5px);
-  text-shadow: 0px 0px 4px #fff;
+  text-shadow: 0px 2px 6px #4e4231;
+  text-shadow: 0 1px 2px rgba(62, 42, 18, 0.85), 0 0 1px rgba(62, 42, 18, 0.6);
 }
 
 /* Fade out top gradient on hover to reveal base background */
@@ -846,7 +849,7 @@ nav {
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     border-radius: 10px;
-    border: 2px inset #474747;
+    border: 1px inset #474747;
     margin: 0px 10px 0px 10px;
 }
 
@@ -983,19 +986,19 @@ nav a.active {
     display: none;
     position: fixed;
     inset: 0;
-    width: 100%;
-    height: 100vh;
-    /* height: 100dvh; */
-    /* margin-top: 59px; */
-    /* background-color: rgba(33, 34, 34, 0.65);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px); */
-    bottom: 10px;
-
-    background: #111;
-    box-shadow: 0px 0px 0px 100px #111111;
+    width: 140px;
+    height: 200px;
+    top: 64px;
+    border-radius: 10px;
 
     z-index: 104;
+
+    justify-self: end;
+
+    background-color: rgba(33, 34, 34, 0.65);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid #101010;
 
     
     justify-content: center;
@@ -1033,22 +1036,22 @@ nav a.active {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 10px;
+    gap: 1.2rem;
 }
 
 .mobile-overlay ul li a {
     color: #fff;
     text-decoration: none;
-    font-size: 3.5rem;
+    font-size: 1rem;
     font-weight: 500;
-    font-family: Gothic Outline;
+    font-family: Amarante;
 
     transition: opacity 0.2s ease;
 }
 
 .mobile-overlay ul li a:hover {
     opacity: 0.6;
-    box-shadow: 0px 1px 0px #ffffff;
+    /* box-shadow: 0px 1px 0px #ffffff; */
     /* filter: drop-shadow(); */
 }
 
@@ -1174,6 +1177,7 @@ h1 span {
     border-radius: 30px;
     font-family: "Amarante", sans-serif;
     font-weight: 600;
+    letter-spacing: 0.03em;
     border: 1px solid #cc9900;
 
     /* background: #ffdeac; Base hover color sits underneath */
@@ -1191,6 +1195,7 @@ h1 span {
     position: absolute;
     inset: 0;
     background: linear-gradient(45deg, #cc9900, #824e00);
+    /* background: radial-gradient(circle at 50% 50%, #cc9900, #824e00); */
     z-index: -1;
     transition: opacity 0.3s ease;
 }
@@ -1199,7 +1204,8 @@ h1 span {
     color: #824e00;
     border-color: #824e00; /* Fixed syntax error here */
     transform: translateY(-5px);
-    text-shadow: 0px 0px 4px #fff;
+    text-shadow: 0px 1px 2px #5f513c;
+    /* text-shadow: none; */
 }
 
 .btn:hover::before {
