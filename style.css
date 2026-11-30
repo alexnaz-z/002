@@ -174,10 +174,32 @@
 ======================================== */
 
 #section1 {
-    background-color: #3d4328;
+    /* background-color: #3d4328;
+    background-color: #373e19; */
     color: #eee6d3;
     padding-inline: clamp(0px, 22vw - 100px, 30%);
     border-top: 2px solid rgb(116, 86, 10);
+
+    position: relative;
+    clip-path: inset(0);
+    /* background-image: linear-gradient(135deg, #353c1b 0%, #505a29 100%);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center; */
+}
+
+#section1::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: linear-gradient(135deg, #303713 0%, #505a29 100%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+#section1> * {
+    position: relative;
+    z-index: 1;
 }
 
 /* SHARED SECTION HEADINGS */
@@ -231,7 +253,7 @@
 }
 
 #section1 .skills-card {
-    background-color: #494e32;
+    background-color: #474d2a;
     border: 1px solid #77734e;
     border-radius: 12px;
     padding: 25px;
@@ -283,7 +305,7 @@
     display: flex;
     align-items: stretch;
     gap: 30px;
-    background-color: #494e32;
+    background-color: #474d2a;
     border: 1px solid #77734e;
     border-radius: 12px;
     padding: 20px;
@@ -321,7 +343,10 @@
     font-weight: 600;
     letter-spacing: 1.5px;
     text-transform: uppercase;
-    color: #d79b79;
+    color: #df773b;
+    border: 1px solid #df773b;
+    padding: 4px 8px;
+    border-radius: 50px;
     margin-bottom: 12px;
     font-family: "Lexend";
 }
@@ -347,7 +372,7 @@
 ======================================== */
 
 #section1 .certificates {
-    padding-block: 55px 80px;
+    padding-block: 55px 70px;
     margin: 0 10px 0 10px;
 }
 
@@ -361,17 +386,19 @@
 /* CERTIFICATE CARDS */
 
 #section1 .certificate-card {
-    background-color: #494e32;
+    background-color: #474d2a;
     border: 1px solid #77734e;
     border-radius: 12px;
     overflow: hidden;
     transition: transform 0.3s ease,
                 border-color 0.3s ease;
+
+    height: 100%;
 }
 
 #section1 .certificate-card:hover {
     transform: translateY(-5px);
-    border-color: #c27c59;
+    border-color: #df773b;
 }
 
 
@@ -381,15 +408,15 @@
 
 #section1 .certificate-image {
     width: 100%;
-    aspect-ratio: 4 / 3;
-    background-color: #202412;
+    aspect-ratio: 16/10;
+    background-color: #2f3618;
     overflow: hidden;
 }
 
 #section1 .certificate-image img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
     transition: transform 0.4s ease;
 }
@@ -411,9 +438,13 @@
     font-weight: 600;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: #d79b79;
+    color: #df773b;
     margin-bottom: 10px;
     font-family: "Lexend";
+    border: 1px solid #df773b;
+    padding: 4px 8px;
+    border-radius: 50px;
+    justify-self: start;
 }
 
 #section1 .certificate-content h3 {
@@ -689,6 +720,12 @@
   border-color: #676767;
 }
 
+.postcard-form input:focus, .postcard-form textarea:focus{
+    outline: 2px solid rgb(118, 101, 9);
+    /* outline: 2px solid linear-gradient(45deg, #3a431b, #41271d); */
+    outline-offset: 2px;
+}
+
 .postcard-form button {
   position: relative;
   display: inline-block;
@@ -803,7 +840,7 @@
 @media (max-width: 700px) {
   #letter{
     padding: 22px 15px 26px 15px;
-      margin: 50px 10px 50px 10px;
+    margin: 50px 10px 50px 10px;
 
     /* grid-gap: 0; */
     grid-template-columns: 1fr;
@@ -1464,16 +1501,17 @@ footer p {
     animation-fill-mode: both;
     animation-timeline: view();
     animation-range: entry 0% cover 50%;
+    will-change: transform, opacity;
 }
 
 @keyframes text-appear {
     from{
         opacity: 0;
-        transform: translateY(30px) scale(0.90);
-        
+        transform: translateY(30px) scale(0.9);
     }
     to{
         opacity: 1;
-        transform: translateY(0);
+        transform: translateY(1);
     }
 }
+
