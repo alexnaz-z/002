@@ -200,7 +200,7 @@ body {
     display: flex;
     align-items: stretch;
     gap: 30px;
-    background-color: #474d2a00;
+    background-color: #8ea229;
     border: 1px solid #77734e;
     box-shadow: 12px 16px 22px #2b2e1aa5;
     border-radius: 12px;
@@ -285,7 +285,7 @@ body {
 /* CERTIFICATE CARDS */
 
 #section1 .certificate-card {
-    background-color: #474d2a00;
+    background-color: #474d2a;
     border: 1px solid #77734e;
     box-shadow: 10px 14px 20px #2b2e1aa5;
     border-radius: 12px;
@@ -331,7 +331,7 @@ body {
 
 #section1 .certificate-content {
     padding: 22px;
-    border-top: 1px solid #77734e;
+    /* border-top: 1px solid #77734e; */
 }
 
 #section1 .certificate-source, #section1 .project-category {
