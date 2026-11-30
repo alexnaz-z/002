@@ -310,7 +310,7 @@ body {
 #section1 .certificate-image {
     width: 100%;
     aspect-ratio: 16/10;
-    background-color: #2f3618;
+    background-color: #232a0e;
     overflow: hidden;
 }
 
@@ -492,7 +492,7 @@ body {
     }
 
     #section1 .certificate-image {
-        aspect-ratio: 16 / 8;
+        aspect-ratio: 16 / 9;
     }
 
     #section1 .certificate-image img {
