@@ -294,6 +294,9 @@ body {
         border-color 0.3s ease;
 
     height: 100%;
+
+    display: flex;
+    flex-direction: column;
 }
 
 #section1 .certificate-card:hover {
@@ -334,6 +337,8 @@ body {
 #section1 .certificate-content {
     display: flex;
     flex-direction: column;
+    flex: 1;
+    /* min-height: 10px; */
     padding: 22px;
     /* border-top: 1px solid #77734e; */
 }
@@ -389,6 +394,7 @@ body {
     line-height: 1.7;
     color: #ded9c7;
     font-family: "Lexend";
+    margin-bottom: 20px;
 }
 
 .viewCert {
@@ -401,12 +407,13 @@ body {
   font-weight: 600;
   border-radius: 6px;
   transition: transform 0.2s ease;
-  align-self: end;
-  margin-top: 15px;
+  align-self: flex-start;
+  margin-top: auto;
   font-family: Lexend;
   font-size: 0.7rem;
   filter: drop-shadow(0 2px 6px #363b1ed9);
   text-shadow: 2px 2px 6px #0000009e;
+  /* margin-top: 20px; */
 }
 
 .viewCert:hover {
