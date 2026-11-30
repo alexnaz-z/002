@@ -33,6 +33,11 @@ body {
     src: url(fonts/CursiveAmber-E4m1j.ttf);
 }
 
+@font-face {
+    font-family: 'GeistMono';
+    src: url(fonts/GeistMono-VariableFont_wght.ttf);
+}
+
 /* remove blue transparent block on clickables for mobile*/
 .logo-link,
 .burger,
@@ -162,7 +167,7 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    font-family: "Lexend";
+    font-family: "GeistMono";
 }
 
 #section1 .skills-list span {
@@ -348,13 +353,13 @@ body {
     display: flex;
     justify-content: space-between;
     font-size: 0.7rem;
-    font-weight: 800;
+    font-weight: 600;
     letter-spacing: 0.15rem;
     text-transform: uppercase;
     color: #d79b79;
     /* color: #ffd7ab; */
     margin-bottom: 10px;
-    font-family: "Lexend";
+    font-family: "GeistMono";
     /* border: 1px solid #df773b; */
     /* border: 1px solid #cc9900; */
     /* padding: 4px 8px; */
@@ -409,7 +414,7 @@ body {
   transition: transform 0.2s ease;
   align-self: flex-start;
   margin-top: auto;
-  font-family: Lexend;
+  font-family: GeistMono;
   font-size: 0.7rem;
   filter: drop-shadow(0 2px 6px #363b1ed9);
   text-shadow: 2px 2px 6px #0000009e;
@@ -929,7 +934,7 @@ nav ul {
     list-style: none;
     margin: 0;
     padding: 0;
-    font-family: "Lexend";
+    font-family: GeistMono;
 }
 
 nav a {
