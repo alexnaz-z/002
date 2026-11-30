@@ -4,6 +4,8 @@
     box-sizing: border-box;
 }
 
+body{background-color: none;}
+
 @font-face {
     font-family: 'Amarante';
     src: url(fonts/Amarante-Regular.ttf);
@@ -189,12 +191,21 @@
 }
 
 #section1::before{
-    content: "";
+    /* content: "";
     position: fixed;
-    inset: 0;
+    inset: 0; */
     background-image: linear-gradient(135deg, #303713 0%, #505a29 100%);
-    z-index: -1;
-    pointer-events: none;
+    /* z-index: -1;
+    pointer-events: none; */
+
+    content: "";
+  position: fixed;
+  top: -10vh;
+  left: 0;
+  width: 100%;
+  height: 120lvh; /* Overscans top & bottom so mobile Chrome's hiding URL bar never exposes a gap */
+  z-index: -1;
+  pointer-events: none;
 }
 
 #section1> * {
@@ -399,6 +410,7 @@
 #section1 .certificate-card:hover {
     transform: translateY(-5px);
     border-color: #df773b;
+    border-color: #cc9900;
 }
 
 
@@ -438,13 +450,19 @@
     font-weight: 600;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: #df773b;
+    /* color: #df773b; */
+    color: #ffd7ab;
     margin-bottom: 10px;
     font-family: "Lexend";
-    border: 1px solid #df773b;
+    /* border: 1px solid #df773b; */
+    border: 1px solid #cc9900;
     padding: 4px 8px;
     border-radius: 50px;
     justify-self: start;
+    background: radial-gradient(circle at 50% 50%, #cc9900, #824e00);
+    /* background: linear-gradient(45deg, #cc9900, #824e00); */
+    filter: drop-shadow(0 2px 2px #3f2600ac);
+    text-shadow: 1px 2px 4px #272727af;
 }
 
 #section1 .certificate-content h3 {
@@ -578,7 +596,8 @@
 
 #section2{
     /* min-height: 100vh; */
-    background-color: #6d2708;
+    /* background-color: #6d2708; */
+    background: radial-gradient(circle at 50% 50%, #954833, #622206);
     padding-inline: clamp(0px, 22vw - 100px, 30%);
     justify-content: center;
     align-items: center;
