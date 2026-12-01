@@ -34,6 +34,11 @@ body {
 }
 
 @font-face {
+    font-family: 'Geist';
+    src: url(fonts/Geist-VariableFont_wght.ttf);
+}
+
+@font-face {
     font-family: 'GeistMono';
     src: url(fonts/GeistMono-VariableFont_wght.ttf);
 }
@@ -177,7 +182,7 @@ body {
     border-radius: 5px;
     color: #eee6d3;
     font-size: 0.8rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.4;
     transition: all 0.25s ease;
 }
@@ -290,9 +295,9 @@ body {
 /* CERTIFICATE CARDS */
 
 #section1 .certificate-card {
-    background-color: #3d4224;
-    border: 1px solid #77734e;
-    box-shadow: 10px 14px 20px #2b2e1aa5;
+    /* background-color: #3d4224; */
+    /* border: 1px solid #77734e;
+    box-shadow: 10px 14px 20px #2b2e1aa5; */
     border-radius: 12px;
     overflow: hidden;
     transition: transform 0.3s ease,
@@ -302,6 +307,9 @@ body {
 
     display: flex;
     flex-direction: column;
+
+    border-right: 1px solid #675d03;
+    /* border-bottom: 1px solid #675d03; */
 }
 
 #section1 .certificate-card:hover {
@@ -320,6 +328,10 @@ body {
     aspect-ratio: 16/10;
     background-color: #282e17;
     overflow: hidden;
+
+    border: 1px solid #77734e;
+    box-shadow: 10px 14px 20px #2b2e1aa5;
+    border-radius: 12px;
 }
 
 #section1 .certificate-image img {
@@ -390,7 +402,8 @@ body {
     line-height: 1.4;
     color: #e6cba8;
     margin-bottom: 12px;
-    font-family: "Amarante";
+    font-family: "Geist";
+    font-weight: 800;
 }
 
 #section1 .certificate-content p {
@@ -398,7 +411,7 @@ body {
     font-weight: 300;
     line-height: 1.7;
     color: #ded9c7;
-    font-family: "Lexend";
+    font-family: "Geist";
     margin-bottom: 20px;
 }
 
@@ -523,6 +536,11 @@ body {
         padding: 5px;
     } */
 
+    #section1 .certificate-card{
+        border-bottom: 1px solid #675d03;
+        border-right: none;
+    }
+
     #section1 .certificates {
         padding-block: 35px 55px;
         margin: 0 10px 0 10px;
@@ -530,7 +548,7 @@ body {
 
     #section1 .certificates-container {
         /* grid-template-columns: 1fr; */
-        gap: 20px;
+        gap: 40px;
     }
 
     #section1 .certificate-image {
