@@ -268,7 +268,7 @@ body {
 #section1 .project-content p {
     color: #ded9c7;
     font-size: 0.95rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.8;
     font-family: "Lexend";
 }
@@ -408,7 +408,7 @@ body {
 
 #section1 .certificate-content p {
     font-size: 0.9rem;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.7;
     color: #ded9c7;
     font-family: "Geist";
@@ -915,8 +915,8 @@ body {
 nav {
     position: fixed;
     top: 10px;
-    left: clamp(0px, 22vw - 100px, 30%);
-    right: clamp(0px, 22vw - 100px, 30%);
+    left: clamp(0px, 20vw - 100px, 30%);
+    right: clamp(0px, 20vw - 100px, 30%);
     z-index: 100;
     display: flex;
     justify-content: space-between;
