@@ -360,7 +360,8 @@ body {
     /* border-top: 1px solid #77734e; */
 }
 
-#section1 .certificate-source, #section1 .project-category {
+#section1 .certificate-source,
+#section1 .project-category {
     display: block;
     display: flex;
     justify-content: space-between;
@@ -416,30 +417,33 @@ body {
 }
 
 .viewCert {
-  display: inline-block;
-  padding: 10px 18px;
-  background-color: #d4a359; /* Accent color */
-  background: linear-gradient(45deg, #cc9900, #824e00);
-  color: #ffd7ab;            /* Dark text */
-  text-decoration: none;     /* Removes the default link underline */
-  font-weight: 600;
-  border-radius: 6px;
-  transition: transform 0.2s ease;
-  align-self: flex-start;
-  margin-top: auto;
-  font-family: GeistMono;
-  font-size: 0.7rem;
-  filter: drop-shadow(0 2px 6px #363b1ed9);
-  text-shadow: 2px 2px 6px #0000009e;
-  /* margin-top: 20px; */
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #d4a359;
+    /* Accent color */
+    background: linear-gradient(45deg, #cc9900, #824e00);
+    color: #ffd7ab;
+    /* Dark text */
+    text-decoration: none;
+    /* Removes the default link underline */
+    font-weight: 600;
+    border-radius: 6px;
+    transition: transform 0.2s ease;
+    align-self: flex-start;
+    margin-top: auto;
+    font-family: GeistMono;
+    font-size: 0.7rem;
+    filter: drop-shadow(0 2px 6px #363b1ed9);
+    text-shadow: 2px 2px 6px #0000009e;
+    /* margin-top: 20px; */
 }
 
 .viewCert:hover {
-  /* background-color: #e2b673; */
-  transform: translateY(-4px);
+    /* background-color: #e2b673; */
+    transform: translateY(-4px);
 }
 
-.viewCert:active{
+.viewCert:active {
     transform: scale(0.90);
 }
 
@@ -447,14 +451,15 @@ body {
 /* ========================================
    RESPONSIVE DESIGN
 ======================================== */
+@media (max-width: 900px) {
+    #section1 .skills-container {
+        grid-template-columns: 1fr;
+    }
+}
 
 /* TABLETS */
 
 @media (max-width: 750px) {
-
-    #section1 .skills-container {
-        grid-template-columns: 1fr;
-    }
 
     /* #section1 .certificates-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -536,7 +541,7 @@ body {
         padding: 5px;
     } */
 
-    #section1 .certificate-card{
+    #section1 .certificate-card {
         border-bottom: 1px solid #675d03;
         border-right: none;
     }
