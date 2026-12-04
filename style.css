@@ -72,6 +72,7 @@ nav {
 .logo {
     font-size: 20px;
     letter-spacing: 2px;
+    /* letter-spacing: 0.05em; */
     color: #fff;
     font-family: "Amarante";
     letter-spacing: 0.15em;
@@ -98,19 +99,42 @@ nav a {
 }
 
 nav ul li a {
-    color: #aaa;
-    display: inline-block;
-    transition: transform 0.3s ease, color 0.2s ease;
+    color: #a1a1a1;
+    font-size: 0.7rem;
+    transition: color 0.3s ease;
+
+    span {
+        color: #aaa;
+        display: inline-block;
+        transition: transform 0.3s ease, color 0.3s ease;
+        text-decoration: none;
+        margin-left: 0.4rem;
+        font-size: 0.9rem;
+    }
+}
+
+nav ul li a.active {
+    color: #ee6631;
+
+    span {
+        color: #ffffff;
+        transform: scale(1.10);
+    }
 }
 
 nav ul li a:hover {
-    color: white;
-    transform: scale(1.08) translateY(-2px);
+    span {
+        color: white;
+        transform: scale(1.08) translateY(-2px);
+    }
 }
 
 nav ul li a:active {
-    transform: scale(0.90);
-    color: #ff4800;
+    span {
+        transform: scale(0.90);
+        /* color: #ff4800; */
+        color: #a1a1a1;
+    }
 }
 
 
@@ -350,9 +374,11 @@ nav ul li a:active {
     min-height: 100vh;
     display: flex;
     align-items: center;
+    justify-content: center;
     /* background-color: #873f2b; */
     background: radial-gradient(circle at 50% 50%, #954833, #6d2708);
     padding-inline: clamp(0px, 22vw - 100px, 30%);
+    border-bottom: 2px solid rgb(116, 86, 10);
 }
 
 .hero-container {
@@ -362,8 +388,7 @@ nav ul li a:active {
     align-items: center;
     justify-content: space-evenly;
     gap: clamp(15px, 4vw, 50px);
-
-
+    max-width: 1060px;
 }
 
 /* LEFT COLUMN: IMAGE */
@@ -644,7 +669,7 @@ h1 span {
 }
 
 #section1 .skills-card {
-    background-color: #3d4224;
+    /* background-color: #3d4224; */
     border: 1px solid #77734e;
     box-shadow: 12px 16px 22px #2b2e1aa5;
     border-radius: 12px;
@@ -899,7 +924,7 @@ h1 span {
 }
 
 #section1 .certificate-content h3 {
-    font-size: 1.2rem;
+    font-size: 1.1rem;
     line-height: 1.4;
     color: #e6cba8;
     margin-bottom: 12px;
@@ -1281,7 +1306,7 @@ h1 span {
 }
 
 .postcard-form button:active {
-    transform: scale(0.90);
+    transform: scale(0.95);
 }
 
 
@@ -1302,6 +1327,12 @@ h1 span {
     transition: 0.2s ease;
     display: inline-block;
 
+    a {
+        font-weight: bold;
+        transition: 0.3s;
+        text-underline-offset: 3px;
+    }
+
     a:link {
         color: #576420;
     }
@@ -1313,14 +1344,6 @@ h1 span {
     a:active {
         color: #242817;
     }
-
-    a[href^="mailto:alexjr.naz@gmail.com"] {
-        font-weight: bold;
-        transition: 0.3s;
-        text-underline-offset: 3px;
-    }
-
-
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -1334,7 +1357,7 @@ h1 span {
 }
 
 #dirMail:active {
-    transform: scale(0.90);
+    transform: scale(0.95);
 }
 
 
