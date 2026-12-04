@@ -667,11 +667,11 @@ h1 span {
 
 #section1 .skills-list span {
     display: inline-block;
-    padding: 8px 12px;
+    padding: 6px 10px;
     border: 1px solid #a49a75;
     border-radius: 5px;
     color: #eee6d3;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     font-weight: 400;
     line-height: 1.4;
     transition: all 0.25s ease;
@@ -778,7 +778,7 @@ h1 span {
 #section1 .certificates-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 30px;
+    gap: 40px;
 }
 
 
@@ -803,17 +803,19 @@ h1 span {
     /* border-bottom: 1px solid #675d03; */
 }
 
-#section1 .certificate-card:hover {
-    transform: translateY(-5px);
-    border-color: #df773b;
-    /* border-color: #cc9900; */
+@media (hover: hover) and (pointer: fine) {
+    #section1 .certificate-card:hover {
+        transform: translateY(-5px);
+        border-color: #df773b;
+        /* border-color: #cc9900; */
 
-    & .certificate-image img {
-        transform: scale(1.04);
-    }
+        & .certificate-image img {
+            transform: scale(1.04);
+        }
 
-    & .certificate-content h3 {
-        color: #faebda;
+        & .certificate-content h3 {
+            color: #faebda;
+        }
     }
 }
 
@@ -906,7 +908,7 @@ h1 span {
     transition: color 0.3s ease;
 }
 
-.ctv{
+.ctv {
     font-size: 0.7rem;
     font-weight: 400;
     line-height: 1.7;
@@ -936,7 +938,7 @@ h1 span {
 /* ========================================
    RESPONSIVE DESIGN
 ======================================== */
-@media (max-width: 900px) {
+@media (max-width: 1060px) {
     #section1 .skills-container {
         grid-template-columns: 1fr;
     }
@@ -967,7 +969,6 @@ h1 span {
     #section1 .project-content {
         padding: 5px;
     }
-
 }
 
 
@@ -1025,6 +1026,10 @@ h1 span {
     #section1 .project-content {
         padding: 5px;
     } */
+
+    #section1 .certificates-container {
+        gap: 40px;
+    }
 
     #section1 .certificate-card {
         border-bottom: 1px solid #675d03;
