@@ -427,7 +427,7 @@ h1 span {
 }
 
 
-/* BUTTON */
+/*  HERO BUTTON */
 .btn {
     position: relative;
     display: inline-block;
@@ -442,7 +442,6 @@ h1 span {
     letter-spacing: 0.03em;
     border: 1px solid #cc9900;
 
-    /* background: #ffdeac; Base hover color sits underneath */
     background: linear-gradient(45deg, #eab76a, #fde2ba);
     color: #ffd7ab;
     filter: drop-shadow(0 4px 8px #41271d);
@@ -462,28 +461,6 @@ h1 span {
     transition: opacity 0.3s ease;
 }
 
-.btn:hover {
-    color: #824e00;
-    border-color: #824e00;
-    /* Fixed syntax error here */
-    transform: translateY(-5px);
-    /* text-shadow: 0px 1px 2px #5f513c; */
-    text-shadow: none;
-
-    i {
-        transform: translateY(-3px) rotate(0deg);
-    }
-}
-
-.btn:hover::before {
-    opacity: 0;
-    /* Smoothly reveals the white background underneath */
-}
-
-.btn:active {
-    transform: scale(0.90);
-}
-
 .btn i {
     margin-left: 6px;
     font-weight: light;
@@ -493,6 +470,29 @@ h1 span {
     transform: translateY(-3px) rotate(-20deg);
     transition: transform 0.3s ease;
 }
+
+@media (hover: hover) and (pointer: fine) {
+    .btn:hover {
+        color: #824e00;
+        border-color: #824e00;
+        transform: translateY(-5px);
+        text-shadow: none;
+    }
+
+    .btn:hover i {
+        transform: translateY(-3px) rotate(0deg);
+    }
+
+    .btn:hover::before {
+        opacity: 0;
+    }
+}
+
+.btn:active {
+    transform: scale(0.90);
+}
+
+
 
 
 /* MOBILE RESPONSIVENESS */
@@ -1252,29 +1252,6 @@ h1 span {
     transition: opacity 0.3s ease;
 }
 
-/* Hover state */
-.postcard-form button:hover {
-    color: #fff9eb;
-    border-color: #9d825d;
-    transform: translateY(-5px);
-    text-shadow: 0px 2px 6px #4e4231;
-    text-shadow: 0 1px 2px rgba(62, 42, 18, 0.85), 0 0 1px rgba(62, 42, 18, 0.6);
-
-    i {
-        transform: translateY(-1px) rotate(20deg);
-    }
-
-}
-
-/* Fade out top gradient on hover to reveal base background */
-.postcard-form button:hover::before {
-    opacity: 0;
-}
-
-.postcard-form button:active {
-    transform: scale(0.90);
-}
-
 .postcard-form button i {
     display: inline-block;
     font-size: 0.75em;
@@ -1283,8 +1260,29 @@ h1 span {
     transition: transform 0.3s ease;
 }
 
+/* Hover state */
+@media (hover: hover) and (pointer: fine) {
+    .postcard-form button:hover {
+        color: #fff9eb;
+        border-color: #9d825d;
+        transform: translateY(-5px);
+        text-shadow: 0px 2px 6px #4e4231;
+        text-shadow: 0 1px 2px rgba(62, 42, 18, 0.85), 0 0 1px rgba(62, 42, 18, 0.6);
+    }
 
+    .postcard-form button:hover i {
+        transform: translateY(-1px) rotate(20deg);
+    }
 
+    .postcard-form button:hover::before {
+        /* Fade out top gradient on hover to reveal base background */
+        opacity: 0;
+    }
+}
+
+.postcard-form button:active {
+    transform: scale(0.90);
+}
 
 
 
@@ -1299,26 +1297,21 @@ h1 span {
 
 #dirMail {
     color: #7f8366;
-    font-family: "Amarante";
-    font-size: 12px;
+    font-family: "Amarante", sans-serif;
     font-size: 0.80em;
     transition: 0.2s ease;
     display: inline-block;
 
     a:link {
-        color: #576420
+        color: #576420;
     }
 
     a:visited {
-        color: #242817
-    }
-
-    a:hover {
-        color: #9d825d
+        color: #242817;
     }
 
     a:active {
-        color: #242817
+        color: #242817;
     }
 
     a[href^="mailto:alexjr.naz@gmail.com"] {
@@ -1326,15 +1319,24 @@ h1 span {
         transition: 0.3s;
         text-underline-offset: 3px;
     }
+
+
 }
 
-#dirMail:hover {
-    transform: scale(1.10);
+@media (hover: hover) and (pointer: fine) {
+    #dirMail:hover {
+        transform: scale(1.10);
+
+        a:hover {
+            color: #9d825d;
+        }
+    }
 }
 
 #dirMail:active {
     transform: scale(0.90);
 }
+
 
 /* Stack vertically on smaller screens: image on top, inputs below */
 @media (max-width: 700px) {
@@ -1413,27 +1415,29 @@ footer {
     font-family: "Amarante";
     font-size: 14px;
     transition: 0.3s ease;
+
+    i:first-child {
+        font-size: 20px;
+    }
+
+    i:last-child {
+        font-size: 11px;
+        transition: transform 0.3s ease;
+    }
 }
 
-.linkedin-link:hover {
-    color: #0077b5;
+@media (hover: hover) and (pointer: fine) {
+    .linkedin-link:hover {
+        color: #0077b5;
+    }
+
+    .linkedin-link:hover i:last-child {
+        transform: translate(3px, -3px);
+    }
 }
 
 .linkedin-link:active {
     transform: scale(0.90);
-}
-
-.linkedin-link i:first-child {
-    font-size: 20px;
-}
-
-.linkedin-link i:last-child {
-    font-size: 11px;
-    transition: transform 0.3s ease;
-}
-
-.linkedin-link:hover i:last-child {
-    transform: translate(3px, -3px);
 }
 
 footer p {
