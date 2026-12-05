@@ -175,7 +175,7 @@ nav a {
 .burger {
     display: none;
     z-index: 150;
-    width: 26px;
+    width: 28px;
     height: 23.6px;
     position: relative;
     cursor: pointer;
@@ -185,9 +185,9 @@ nav a {
 .line {
     position: absolute;
     left: 0;
-    width: 26px;
-    height: 1px;
-    border-block: 0.5px solid #fff;
+    width: 28px;
+    height: 2px;
+    border-block: 0.5px;
     background: #fff;
 
 }
