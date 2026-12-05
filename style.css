@@ -759,7 +759,7 @@ h1 span {
 } */
 
 #section1 .project-content h3 {
-    font-size: clamp(1.25rem, 2vw, 1.7rem);
+    font-size: clamp(1.2rem, 2vw, 1.7rem);
     line-height: 1.4;
     color: #e6cba8;
     margin-bottom: 15px;
@@ -768,7 +768,7 @@ h1 span {
 
 #section1 .project-content p {
     color: #ded9c7;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     font-weight: 400;
     line-height: 1.8;
     font-family: "Lexend";
@@ -910,11 +910,11 @@ h1 span {
 }
 
 #section1 .certificate-content h3 {
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     line-height: 1.4;
     color: #e6cba8;
     margin-bottom: 12px;
-    font-family: "Geist";
+    font-family: "Amarante";
     font-weight: 700;
     transition: color 0.3s ease;
 }
@@ -935,7 +935,7 @@ h1 span {
     font-weight: 400;
     line-height: 1.7;
     color: #ded9c7;
-    font-family: "Geist";
+    font-family: "Lexend";
 }
 
 .certificate-content {
