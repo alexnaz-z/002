@@ -176,27 +176,28 @@ nav a {
     display: none;
     z-index: 150;
     width: 26px;
-    height: 23.6px;
+    height: 24px;
     position: relative;
     cursor: pointer;
-    /* background-color: #3d4328; */
+    background-color: #3d4328;
 }
 
 .line {
     position: absolute;
     left: 0;
+    top: 11px; /* Both lines share the exact center anchor */
     width: 26px;
     height: 2px;
     background: #fff;
-
+    will-change: transform; /* Keeps both lines on the GPU layer at rest */
 }
 
 .line1 {
-    top: 7px;
+    transform: translateY(-4px); /* Equivalent to top: 7px */
 }
 
 .line2 {
-    top: 15px;
+    transform: translateY(4px);  /* Equivalent to top: 15px */
 }
 
 /* OPEN */
@@ -213,27 +214,23 @@ nav a {
 }
 
 @keyframes mergeTop {
-    to {
-        top: 11px;
-    }
+    from { transform: translateY(-4px); }
+    to   { transform: translateY(0); }
 }
 
 @keyframes mergeBottom {
-    to {
-        top: 11px;
-    }
+    from { transform: translateY(4px); }
+    to   { transform: translateY(0); }
 }
 
 @keyframes rotateTop {
-    to {
-        transform: rotate(45deg);
-    }
+    from { transform: translateY(0) rotate(0deg); }
+    to   { transform: translateY(0) rotate(45deg); }
 }
 
 @keyframes rotateBottom {
-    to {
-        transform: rotate(-45deg);
-    }
+    from { transform: translateY(0) rotate(0deg); }
+    to   { transform: translateY(0) rotate(-45deg); }
 }
 
 /* CLOSE */
@@ -250,47 +247,23 @@ nav a {
 }
 
 @keyframes resetRotateTop {
-    from {
-        top: 11px;
-        transform: rotate(45deg);
-    }
-
-    to {
-        top: 11px;
-        transform: rotate(0deg);
-    }
+    from { transform: translateY(0) rotate(45deg); }
+    to   { transform: translateY(0) rotate(0deg); }
 }
 
 @keyframes resetRotateBottom {
-    from {
-        top: 11px;
-        transform: rotate(-45deg);
-    }
-
-    to {
-        top: 11px;
-        transform: rotate(0deg);
-    }
+    from { transform: translateY(0) rotate(-45deg); }
+    to   { transform: translateY(0) rotate(0deg); }
 }
 
 @keyframes moveTopBack {
-    from {
-        top: 11px;
-    }
-
-    to {
-        top: 7px;
-    }
+    from { transform: translateY(0); }
+    to   { transform: translateY(-4px); }
 }
 
 @keyframes moveBottomBack {
-    from {
-        top: 11px;
-    }
-
-    to {
-        top: 15px;
-    }
+    from { transform: translateY(0); }
+    to   { transform: translateY(4px); }
 }
 
 
