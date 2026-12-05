@@ -19,7 +19,7 @@ if (menuToggle) {
 // SCROLL NAVIGATION
 
 const sections = document.querySelectorAll("#home, #section1, #section2");
-const navLinks = document.querySelectorAll("nav ul li a");
+const navLinks = document.querySelectorAll("nav ul li a, .mobile-overlay ul li a");
 
 function updateActiveLink() {
     let currentSection = "";
