@@ -175,19 +175,18 @@ nav a {
 .burger {
     display: none;
     z-index: 150;
-    width: 28px;
-    height: 24.5px;
+    width: 26px;
+    height: 23.6px;
     position: relative;
     cursor: pointer;
-    background-color: #3d4328;
+    /* background-color: #3d4328; */
 }
 
 .line {
     position: absolute;
     left: 0;
-    width: 28px;
+    width: 26px;
     height: 2px;
-    border-block: 0.5px;
     background: #fff;
 
 }
