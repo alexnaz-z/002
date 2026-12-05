@@ -175,19 +175,19 @@ nav a {
 .burger {
     display: none;
     z-index: 150;
-    width: 26px;
+    width: 28px;
     height: 24px;
     position: relative;
     cursor: pointer;
-    background-color: #3d4328;
+    /* background-color: #3d4328; */
 }
 
 .line {
     position: absolute;
     left: 0;
     top: 11px; /* Both lines share the exact center anchor */
-    width: 26px;
-    height: 2px;
+    width: 28px;
+    height: 1.8px;
     background: #fff;
     will-change: transform; /* Keeps both lines on the GPU layer at rest */
 }
