@@ -186,7 +186,8 @@ nav a {
     position: absolute;
     left: 0;
     width: 26px;
-    height: 2px;
+    height: 1px;
+    /* border-block: 0.5px; */
     background: #fff;
 
 }
@@ -663,7 +664,7 @@ h1 span {
 }
 
 #section1 .skills-card h3 {
-    font-size: 1.35rem;
+    font-size: 1.2rem;
     color: #e6cba8;
     margin-bottom: 20px;
     font-family: "Amarante";
@@ -768,7 +769,7 @@ h1 span {
 
 #section1 .project-content p {
     color: #ded9c7;
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     font-weight: 400;
     line-height: 1.8;
     font-family: "Lexend";
