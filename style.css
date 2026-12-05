@@ -79,6 +79,11 @@ nav {
     }
 }
 
+nav img {
+    height: 70%;
+    width: auto;
+}
+
 .logo {
     font-size: 20px;
     letter-spacing: 20px;
@@ -185,19 +190,23 @@ nav a {
 .line {
     position: absolute;
     left: 0;
-    top: 11px; /* Both lines share the exact center anchor */
+    top: 11px;
+    /* Both lines share the exact center anchor */
     width: 26px;
     height: 1.8px;
     background: #fff;
-    will-change: transform; /* Keeps both lines on the GPU layer at rest */
+    will-change: transform;
+    /* Keeps both lines on the GPU layer at rest */
 }
 
 .line1 {
-    transform: translateY(-4px); /* Equivalent to top: 7px */
+    transform: translateY(-4px);
+    /* Equivalent to top: 7px */
 }
 
 .line2 {
-    transform: translateY(4px);  /* Equivalent to top: 15px */
+    transform: translateY(4px);
+    /* Equivalent to top: 15px */
 }
 
 /* OPEN */
@@ -214,23 +223,43 @@ nav a {
 }
 
 @keyframes mergeTop {
-    from { transform: translateY(-4px); }
-    to   { transform: translateY(0); }
+    from {
+        transform: translateY(-4px);
+    }
+
+    to {
+        transform: translateY(0);
+    }
 }
 
 @keyframes mergeBottom {
-    from { transform: translateY(4px); }
-    to   { transform: translateY(0); }
+    from {
+        transform: translateY(4px);
+    }
+
+    to {
+        transform: translateY(0);
+    }
 }
 
 @keyframes rotateTop {
-    from { transform: translateY(0) rotate(0deg); }
-    to   { transform: translateY(0) rotate(45deg); }
+    from {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    to {
+        transform: translateY(0) rotate(45deg);
+    }
 }
 
 @keyframes rotateBottom {
-    from { transform: translateY(0) rotate(0deg); }
-    to   { transform: translateY(0) rotate(-45deg); }
+    from {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    to {
+        transform: translateY(0) rotate(-45deg);
+    }
 }
 
 /* CLOSE */
@@ -247,23 +276,43 @@ nav a {
 }
 
 @keyframes resetRotateTop {
-    from { transform: translateY(0) rotate(45deg); }
-    to   { transform: translateY(0) rotate(0deg); }
+    from {
+        transform: translateY(0) rotate(45deg);
+    }
+
+    to {
+        transform: translateY(0) rotate(0deg);
+    }
 }
 
 @keyframes resetRotateBottom {
-    from { transform: translateY(0) rotate(-45deg); }
-    to   { transform: translateY(0) rotate(0deg); }
+    from {
+        transform: translateY(0) rotate(-45deg);
+    }
+
+    to {
+        transform: translateY(0) rotate(0deg);
+    }
 }
 
 @keyframes moveTopBack {
-    from { transform: translateY(0); }
-    to   { transform: translateY(-4px); }
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-4px);
+    }
 }
 
 @keyframes moveBottomBack {
-    from { transform: translateY(0); }
-    to   { transform: translateY(4px); }
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(4px);
+    }
 }
 
 
@@ -1508,6 +1557,7 @@ img {
 
 /* remove blue transparent block on clickables for mobile*/
 .logo-link,
+nav img,
 .burger,
 nav ul li a,
 .mobile-overlay ul li a,
