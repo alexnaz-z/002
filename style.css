@@ -53,8 +53,12 @@ body {
 nav {
     position: fixed;
     top: 10px;
-    left: clamp(0px, 20vw - 100px, 30%);
-    right: clamp(0px, 20vw - 100px, 30%);
+    /* left: clamp(0px, 20vw - 100px, 30%);
+    right: clamp(0px, 20vw - 100px, 30%); */
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+    width: calc(100% - 20px);
     z-index: 100;
     display: flex;
     justify-content: space-between;
@@ -64,20 +68,19 @@ nav {
     background-color: rgba(33, 34, 34, 0.65);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    border-radius: 10px;
+    border-radius: 15px;
     border: 1px inset #474747;
-    margin: 0px 10px 0px 10px;
+    max-width: 1060px;
 }
 
 .logo {
     font-size: 20px;
-    letter-spacing: 2px;
+    letter-spacing: 20px;
     /* letter-spacing: 0.05em; */
     color: #fff;
     font-family: "Amarante";
     letter-spacing: 0.15em;
     line-height: 0;
-
 }
 
 .logo span {
@@ -85,22 +88,40 @@ nav {
     color: #8ea040;
 }
 
-nav ul {
-    display: flex;
-    gap: 35px;
+
+/* ////////// NAV LINKS ////////// */
+
+nav ul,
+.mobile-overlay ul {
+    font-family: GeistMono;
     list-style: none;
     margin: 0;
     padding: 0;
-    font-family: GeistMono;
+}
+
+/* Keep desktop list layout horizontal */
+nav ul {
+    display: flex;
+    gap: 35px;
+}
+
+/* Keep mobile overlay list vertical */
+.mobile-overlay ul {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.2rem;
 }
 
 nav a {
     text-decoration: none;
 }
 
-nav ul li a {
+/* Shared base & span styles for both navbars */
+:is(nav, .mobile-overlay) ul li a {
     color: #a1a1a1;
     font-size: 0.7rem;
+    text-decoration: none;
     transition: color 0.3s ease;
 
     span {
@@ -113,33 +134,37 @@ nav ul li a {
     }
 }
 
-nav ul li a.active {
+/* Shared active state */
+:is(nav, .mobile-overlay) ul li a.active {
     color: #ee6631;
 
     span {
         color: #ffffff;
-        transform: scale(1.10);
+        transform: scale(1.05);
     }
 }
 
-nav ul li a:hover {
-    span {
-        color: white;
-        transform: scale(1.08) translateY(-2px);
+/* Shared hover state (fine pointers / desktop) */
+@media (hover: hover) and (pointer: fine) {
+    :is(nav, .mobile-overlay) ul li a:hover {
+        span {
+            color: white;
+            transform: scale(1.05) translateY(-2px);
+        }
     }
 }
 
-nav ul li a:active {
+/* Shared press/active state */
+:is(nav, .mobile-overlay) ul li a:active {
     span {
-        transform: scale(0.90);
-        /* color: #ff4800; */
+        transform: scale(0.95);
         color: #a1a1a1;
     }
 }
 
 
 
-/* -----BURGER----- */
+/* -----BURGER BUTTON----- */
 
 .burger {
     display: none;
@@ -277,20 +302,24 @@ nav ul li a:active {
     margin-right: 10px;
     /* width: 140px;
     height: 200px; */
-    padding: 35px 25px;
+    padding: 30px 25px;
     border-radius: 10px;
-    border-radius: 60px 10px 10px 10px;
+    border-radius: 50px 10px 10px 10px;
     z-index: 104;
 
     /* Frosted glass surfaceghhhhhhhhhhhhhhhhj */
-    background-color: rgba(92, 106, 48, 0.58);
+    /* background-color: rgba(92, 106, 48, 0.58);
     backdrop-filter: blur(8px) saturate(125%);
-    -webkit-backdrop-filter: blur(8px) saturate(125%);
+    -webkit-backdrop-filter: blur(8px) saturate(125%); */
 
     /* Subtle glass border and shadow */
-    border: 1px solid rgba(235, 240, 206, 0.35);
-    /* box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22); */
+    /* border: 1px solid rgba(235, 240, 206, 0.35);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22); */
 
+    background-color: rgba(33, 34, 34, 0.855);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    
     box-shadow: 0px 2px 10px #3c3c3ce0;
 
     /* Closed state (animatable) */
@@ -311,47 +340,6 @@ nav ul li a:active {
     visibility: visible;
     pointer-events: auto;
     transform: translateY(0);
-}
-
-/* NAVIGATION LINKS */
-.mobile-overlay ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1.2rem;
-}
-
-.mobile-overlay ul li {
-    transition: 0.2s ease;
-}
-
-.mobile-overlay ul li:active {
-    transform: scale(0.80);
-}
-
-
-.mobile-overlay ul li a {
-    display: inline-block;
-    color: #fffaf0;
-    text-decoration: none;
-    font-size: 1.1rem;
-    font-weight: 500;
-    font-family: 'Amarante', cursive;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
-    color: #fffdf7;
-    text-shadow: 0 1px 3px rgba(52, 34, 6, 0.75);
-
-    opacity: 0.65;
-    transition: opacity 0.2s ease, transform 0.2s ease;
-}
-
-.mobile-overlay ul li a:hover {
-    opacity: 1;
-    transform: scale(1.05);
 }
 
 /* BURGER ABOVE OVERLAY */
