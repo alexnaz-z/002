@@ -423,7 +423,7 @@ nav a {
     object-fit: cover;
     border-radius: 50%;
     border: 4px inset #b87333;
-    box-shadow: 0px 0px 70px  #b87333a1, 0px 0px 15px #b87333 inset;
+    box-shadow: 0px 0px 15px #b87333, 0px 0px 15px #b87333 inset;
 }
 
 /* RIGHT COLUMN: CONTENT */
