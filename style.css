@@ -606,7 +606,7 @@ h1 span {
     }
 
     .hero-image img {
-        max-width: 230px;
+        max-width: 220px;
         aspect-ratio: 1 / 1;
     }
 /* 
@@ -617,7 +617,7 @@ h1 span {
     } */
 
     .subtitle {
-        margin-top: 20px;
+        margin-top: 10px;
         margin-bottom: 15px;
         text-align: center;
         width: 100%;
@@ -645,6 +645,7 @@ h1 span {
         width: 100%;
         align-self: center;
         /* background-color: #3f1515; */
+        margin-bottom: 10px;
     }
 
 }
