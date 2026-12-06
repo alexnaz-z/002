@@ -492,8 +492,8 @@ h1 span {
     display: inline-block;
     padding-block: 15px;
     font-family: "GeistMono", sans-serif;
-    font-weight: 500;
-    font-size: clamp(0.8rem, 1vw, 1.1rem);
+    font-weight: 400;
+    font-size: clamp(0.9rem, 1vw, 1.1rem);
     letter-spacing: 0.03em;
     text-decoration: none;
     text-shadow: 2px 2px 10px rgba(33, 33, 33, 0.836);
@@ -594,7 +594,7 @@ h1 span {
 
     .hero {
         padding-top: 100px;
-        padding-bottom: 60px;
+        padding-bottom: 50px;
     }
 
     .hero-container {
@@ -620,7 +620,7 @@ h1 span {
 
     .subtitle {
         margin-top: 10px;
-        margin-bottom: 15px;
+        /* margin-bottom: 15px; */
         text-align: center;
         width: 100%;
     }
