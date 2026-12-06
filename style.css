@@ -437,6 +437,7 @@ nav a {
     font-size: clamp(0.7rem, 1vw, 0.9rem);
     margin-bottom: 25px;
     font-family: "Lexend";
+    width: 100%;
 }
 
 h1 {
@@ -616,15 +617,18 @@ h1 span {
         aspect-ratio: 1 / 1;
     }
 
-    /* .hero-content {
+    .hero-content {
         align-items: center;
-        text-align: center;
-    } */
+        /* text-align: center; */
+    }
 
     #btnContainer {
         gap: 20px;
     }
 
+    .subtitle {
+        text-align: center;
+    }
 }
 
 
