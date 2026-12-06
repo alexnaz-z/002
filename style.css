@@ -619,7 +619,7 @@ h1 span {
     .subtitle {
         margin-top: 20px;
         margin-bottom: 15px;
-        text-align: center;
+        /* text-align: center; */
         width: 100%;
     }
 
@@ -636,9 +636,9 @@ h1 span {
 
     .hero-content h1 {
         max-width: 400px;
-        text-align: center;
-        width: 100%;
-        align-self: center;
+        /* text-align: center; */
+        /* width: 100%; */
+        /* align-self: center; */
     }
 
 }
@@ -1659,7 +1659,7 @@ nav img,
 nav ul li a,
 .mobile-overlay ul li a,
 .btn,
-#resume,
+.resume,
 #section1 .certificate-card,
 .postcard-form button,
 #dirMail,
