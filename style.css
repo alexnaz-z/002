@@ -588,11 +588,11 @@ h1 span {
 
 
 /* MID SCREEN RESPONSIVENESS */
-@media (max-width: 640px) {
+@media (max-width: 700px) {
 
     .hero {
         padding-top: 100px;
-        padding-bottom: 90px;
+        padding-bottom: 60px;
     }
 
     .hero-container {
@@ -619,26 +619,32 @@ h1 span {
     .subtitle {
         margin-top: 20px;
         margin-bottom: 15px;
-        /* text-align: center; */
+        text-align: center;
         width: 100%;
     }
 
     .description {
         text-align: start;
         margin-top: 10px;
-        /* max-width: 415px; */
-        align-self: start;
+        max-width: 530px;
+        align-self: center;
+        text-align: center;
+        /* background-color: #282e17; */
     }
 
     #btnContainer {
         gap: 15px;
+        justify-content: center;
+        /* background-color: #fff; */
+        flex-direction: column;
     }
 
     .hero-content h1 {
         max-width: 400px;
-        /* text-align: center; */
-        /* width: 100%; */
-        /* align-self: center; */
+        text-align: center;
+        width: 100%;
+        align-self: center;
+        /* background-color: #3f1515; */
     }
 
 }
