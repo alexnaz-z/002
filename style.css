@@ -524,7 +524,7 @@ h1 span {
 
 .toast {
     position: fixed;
-    bottom: 24px;
+    bottom: 60px;
     left: 50%;
     transform: translateX(-50%) translateY(20px);
     background-color: #2b1d16;
