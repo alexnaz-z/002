@@ -184,3 +184,23 @@ mobileLinks.forEach(link => {
 
 });
 
+
+
+// RESUME TOAST
+
+const resumeBtn = document.getElementById("resumeBtn");
+const toast = document.getElementById("toast");
+let toastTimeout;
+
+resumeBtn.addEventListener("click", (e) => {
+  e.preventDefault(); // Stops the link from jumping to #section1
+
+  // Show the toast
+  toast.classList.add("show");
+
+  // Reset timer if clicked multiple times quickly
+  clearTimeout(toastTimeout);
+  toastTimeout = setTimeout(() => {
+    toast.classList.remove("show");
+  }, 3000); // Hides after 3 seconds
+});
