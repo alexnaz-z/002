@@ -193,14 +193,32 @@ const toast = document.getElementById("toast");
 let toastTimeout;
 
 resumeBtn.addEventListener("click", (e) => {
-  e.preventDefault(); // Stops the link from jumping to #section1
+    e.preventDefault(); // Stops the link from jumping to #section1
 
-  // Show the toast
-  toast.classList.add("show");
+    // Show the toast
+    toast.classList.add("show");
 
-  // Reset timer if clicked multiple times quickly
-  clearTimeout(toastTimeout);
-  toastTimeout = setTimeout(() => {
-    toast.classList.remove("show");
-  }, 3000); // Hides after 3 seconds
+    // Reset timer if clicked multiple times quickly
+    clearTimeout(toastTimeout);
+    toastTimeout = setTimeout(() => {
+        toast.classList.remove("show");
+    }, 3000); // Hides after 3 seconds
+});
+
+
+
+// CLEAR FORM
+const postcardForm = document.querySelector('.postcard-form');
+
+postcardForm.addEventListener('submit', async (e) => {
+    e.preventDefault(); // Blocks the redirect to Web3Forms' branded page
+
+    const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: new FormData(postcardForm)
+    });
+
+    if (response.ok) {
+        postcardForm.reset(); // Clears the inputs while keeping the user on your site
+    }
 });
