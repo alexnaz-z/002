@@ -294,15 +294,20 @@
                 </div>
             </div>
 
-            <form class="postcard-form">
+            <form class="postcard-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="ace2045b-aa24-4720-8f5e-ecd47bead708">
+
                 <label for="name">Name</label>
-                <input id="name" type="text" placeholder="Y/N" required>
+                <input id="name" name="name" type="text" placeholder="Y/N" required>
 
                 <label for="email">Email</label>
-                <input id="email" type="email" placeholder="you@example.com" required>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required>
 
                 <label for="message">Message</label>
-                <textarea id="message" rows="4" placeholder="Write your postcard message..."></textarea>
+                <textarea id="message" name="message" rows="4" placeholder="Write your postcard message..."></textarea>
+
+                <!-- Optional: Anti-spam honeypot field -->
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
 
                 <div id="sendCont">
                     <button type="submit">Send postcard <i class="fa-solid fa-paper-plane"></i></button>
