@@ -1462,8 +1462,11 @@ h1 span {
 
 .toast-box {
     position: relative;
-    width: min(90vw, 360px);
+    /* width: min(90vw, 360px); */
+    max-width: 360px;
+    /* aspect-ratio: 16/13; */
     padding: 2rem 1.5rem 1.75rem;
+    /* margin-inline: 10px; */
     background-color: #e8e4d6;
     /* Warm parchment tone — adjust to match your card */
     color: #2c241e;
@@ -1513,7 +1516,7 @@ h1 span {
 
 .toast-message {
     margin: 0;
-    font-size: 1.8rem;
+    font-size: 1.7rem;
     line-height: 1.5;
     font-family: amber;
     font-weight: 600;
