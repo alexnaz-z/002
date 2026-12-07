@@ -1499,15 +1499,13 @@ h1 span {
     }
 }
 
-.toast-gif-placeholder {
+.toast-gif {
     max-width: 180px;
-    /* height: 100px; */
     aspect-ratio: 4 / 3;
     margin: 0 auto 1rem;
     border-radius: 10px;
     background: rgba(135, 63, 43, 0.12);
     box-shadow: 4px 6px 26px #35353557;
-    /* Placeholder tint — swap with your <img> later */
     background-image: url("images/giphy.gif");
     background-size: cover;
     background-position: center;
@@ -1523,7 +1521,6 @@ h1 span {
     color: #3a431b;
 }
 
-/* Progress line at the bottom edge of the toast */
 .toast-progress {
     position: absolute;
     bottom: 0;
