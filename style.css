@@ -522,6 +522,36 @@ h1 span {
     transform: scale(0.90);
 }
 
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background-color: #2b1d16; /* Matches your dark brown header */
+  color: #f5e6d3;
+  font-family: GeistMono;
+  font-size: 0.9rem;
+  border: 1px solid #d49a2a; /* Matches your gold accent */
+  padding: 12px 20px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 9999;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.toast i {
+  color: #e5a93c;
+}
 
 /*  HERO BUTTON */
 .btn {
@@ -542,7 +572,7 @@ h1 span {
     filter: drop-shadow(2px 4px 8px #41271dbb);
     overflow: hidden;
     z-index: 1;
-    transition: transform 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    transition: transform 0.3s ease, color 0.3s ease, border-color 0.3s ease, filter 0.3s ease;
 }
 
 /* Gradient layer on top */
@@ -585,6 +615,7 @@ h1 span {
 
 .btn:active {
     transform: scale(0.90);
+    filter: brightness(0.80);
 }
 
 
