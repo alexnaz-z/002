@@ -389,8 +389,10 @@ nav a {
 
 .hero {
     /* min-height: 100vh; */
-    padding-top: 160px;
-    padding-bottom: 120px;
+    /* padding-top: 160px; */
+    /* padding-bottom: 120px; */
+    padding-top: clamp(100px, 9.8vw, 150px);
+    padding-bottom: clamp(50px, 10vw, 120px);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -648,10 +650,10 @@ nav a {
 
 @media (max-width: 700px) {
 
-    .hero {
+    /* .hero {
         padding-top: 100px;
         padding-bottom: 50px;
-    }
+    } */
 
     .hero-container {
         margin-inline: 30px;
