@@ -1439,8 +1439,6 @@ h1 span {
     }
 }
 
-
-
 /* TOAST - POSTCARD FORM */
 .toast-overlay {
     position: fixed;
@@ -1450,8 +1448,8 @@ h1 span {
     justify-content: center;
     background: rgba(0, 0, 0, 0.35);
     backdrop-filter: blur(4px);
-    opacity: 0;
-    visibility: hidden;
+    /* opacity: 0;
+    visibility: hidden; */
     transition: opacity 0.25s ease, visibility 0.25s ease;
     z-index: 9999;
 
