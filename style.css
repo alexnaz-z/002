@@ -863,6 +863,8 @@ nav a {
     margin-inline: 30px;
     max-width: 1060px;
 
+    /* background-color: #fff; */
+
     .project-card {
         display: flex;
         align-items: stretch;
@@ -873,6 +875,8 @@ nav a {
         border-radius: 12px;
         padding: 20px;
         overflow: hidden;
+
+        /* background-color: #4f3333; */
 
         .project-image {
             flex: 0 0 40%;
@@ -893,12 +897,16 @@ nav a {
             justify-content: center;
             padding-block: 10px;
 
+            /* background-color: #fff; */
+
             h3 {
                 font-size: clamp(1.2rem, 2vw, 1.7rem);
                 line-height: 1.4;
                 color: #e6cba8;
                 margin-bottom: 15px;
                 font-family: "Amarante";
+
+                /* background-color: #953737; */
             }
 
             p {
@@ -907,6 +915,8 @@ nav a {
                 font-weight: 400;
                 line-height: 1.8;
                 font-family: "Lexend";
+
+                /* background-color: #cf1010; */
             }
         }
     }
@@ -1065,8 +1075,8 @@ nav a {
 @media (max-width: 750px) {
     .project-card {
         flex-direction: column;
-        gap: 20px;
-        padding: 15px;
+        gap: 10px;
+        padding: 10px;
 
         .project-image {
             flex: none;
