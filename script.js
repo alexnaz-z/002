@@ -18,7 +18,7 @@ if (menuToggle) {
 
 // SCROLL NAVIGATION
 
-const sections = document.querySelectorAll("#home, #section1, #section2");
+const sections = document.querySelectorAll("#home, #about, #contact");
 const navLinks = document.querySelectorAll("nav ul li a, .mobile-overlay ul li a");
 
 function updateActiveLink() {
@@ -193,7 +193,7 @@ const toast = document.getElementById("toast");
 let toastTimeout;
 
 resumeBtn.addEventListener("click", (e) => {
-    e.preventDefault(); // Stops the link from jumping to #section1
+    e.preventDefault(); // Stops the link from jumping to #about
 
     // Show the toast
     toast.classList.add("show");
