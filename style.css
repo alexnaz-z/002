@@ -1277,7 +1277,7 @@ nav a {
     padding: 0 0 0 25px;
     /* background-color: #b66b4b; */
 
-    .postcard-form label {
+    label {
         font-family: "Amarante";
         font-size: 12px;
     }
@@ -1625,7 +1625,7 @@ footer {
                 color: #0077b5;
             }
 
-            .linkedin-link:hover i:last-child {
+            &:hover i:last-child {
                 transform: translate(3px, -3px);
             }
         }
@@ -1635,7 +1635,7 @@ footer {
         }
     }
 
-    footer p {
+    p {
         color: rgb(101, 87, 8);
         font-size: 13px;
         font-family: "Amarante";
