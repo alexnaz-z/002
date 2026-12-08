@@ -413,7 +413,7 @@ nav a {
 
 
 /* ========================================
-   LEFT COLUMN: IMAGE
+   RIGHT COLUMN: IMAGE
 ======================================== */
 
 .hero-image {
@@ -436,7 +436,7 @@ nav a {
 }
 
 /* ========================================
-   RIGHT COLUMN: CONTENT
+   LEFT COLUMN: CONTENT
 ======================================== */
 
 .hero-content {
@@ -1073,7 +1073,7 @@ nav a {
 
 /* TABLETS */
 @media (max-width: 750px) {
-    #about .project-card {
+    .projects .project-card {
         flex-direction: column;
         gap: 20px;
         padding: 15px;
@@ -1139,6 +1139,10 @@ nav a {
 
                 .certificate-image {
                     aspect-ratio: 16 / 9;
+                }
+
+                &:hover {
+                    border-bottom-color: #df773b;
                 }
             }
         }
