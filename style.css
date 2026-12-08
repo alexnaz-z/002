@@ -524,16 +524,16 @@ h1 span {
 
 .toast {
     position: fixed;
-    bottom: 60px;
+    bottom: 30px;
     left: 50%;
     transform: translateX(-50%) translateY(20px);
     background-color: #2b1d16;
     /* Matches your dark brown header */
     color: #f5e6d3;
     font-family: GeistMono;
-    font-size: clamp(0.7rem, 1.2vw, 0.8rem);
+    font-size: 0.8rem;
     border: 1px solid #d49a2a;
-    padding: 8px 16px;
+    padding: 10px 20px;
     border-radius: 50px;
     display: flex;
     align-items: center;
@@ -549,11 +549,11 @@ h1 span {
     i {
         color: #e5a93c;
     }
-}
 
-.toast.show {
-    opacity: 1;
-    transform: translateX(-50%) translateY(0);
+    &.show {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
 }
 
 /*  HERO BUTTON */
@@ -1440,7 +1440,7 @@ h1 span {
     transform: scale(0.95);
 }
 
-/* POSTCARD FORM TOAST */
+/* TOAST - POSTCARD FORM */
 .toast-overlay {
     position: fixed;
     inset: 0;
@@ -1453,19 +1453,26 @@ h1 span {
     visibility: hidden;
     transition: opacity 0.25s ease, visibility 0.25s ease;
     z-index: 9999;
-}
 
-.toast-overlay.show {
-    opacity: 1;
-    visibility: visible;
+    &.show {
+        opacity: 1;
+        visibility: visible;
+
+        .toast-box {
+            transform: scale(1);
+        }
+
+        .toast-progress {
+            animation: toastTimer 5s linear forwards;
+        }
+    }
 }
 
 .toast-box {
     position: relative;
     /* width: min(90vw, 360px); */
     max-width: 340px;
-    /* aspect-ratio: 16/13; */
-    padding: 2rem 1.5rem 1.75rem;
+    padding: 2rem 1.5rem 1.3rem;
     /* margin-inline: 10px; */
     background-color: #e8e4d6;
     color: #2c241e;
@@ -1475,66 +1482,77 @@ h1 span {
     overflow: hidden;
     transform: scale(0.94);
     transition: transform 0.25s ease;
-}
 
-.toast-overlay.show .toast-box {
-    transform: scale(1);
-}
+    .toast-close {
+        position: absolute;
+        top: 0rem;
+        right: 0rem;
+        padding: 0.80rem;
+        background: transparent;
+        border: none;
+        color: inherit;
+        font-size: 1.1rem;
+        cursor: pointer;
+        opacity: 0.65;
+        transition: opacity 0.3s ease, transform 0.3s ease;
 
-.toast-close {
-    position: absolute;
-    top: 0rem;
-    right: 0rem;
-    padding: 0.80rem;
-    background: transparent;
-    border: none;
-    color: inherit;
-    font-size: 1.1rem;
-    cursor: pointer;
-    opacity: 0.65;
-    transition: opacity 0.3s ease;
+        @media (hover: hover) and (pointer: fine) {
+            &:hover {
+                opacity: 1;
+                transform: scale(1.15);
+            }
 
-    &:hover {
-        opacity: 1;
+            &:active {
+                transform: scale(0.90);
+            }
+        }
+    }
+
+    .toast-gif {
+        max-width: 180px;
+        aspect-ratio: 4 / 3;
+        margin: 0 auto 1rem;
+        border-radius: 10px;
+        background: rgba(135, 63, 43, 0.12);
+        box-shadow: 4px 6px 26px #35353557;
+        background-image: url("images/giphy.gif");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .toast-message {
+        margin: 0;
+        font-size: 1.7rem;
+        line-height: 1.5;
+        font-family: amber;
+        font-weight: 600;
+        color: #3a431b;
+    }
+
+    .toast-progress {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        height: 4px;
+        width: 100%;
+        background: #873f2b;
+        transform: scaleX(0);
+        transform-origin: left center;
     }
 }
 
-.toast-gif {
-    max-width: 180px;
-    aspect-ratio: 4 / 3;
-    margin: 0 auto 1rem;
-    border-radius: 10px;
-    background: rgba(135, 63, 43, 0.12);
-    box-shadow: 4px 6px 26px #35353557;
-    background-image: url("images/giphy.gif");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
+.toast-overlay.show {
+    opacity: 1;
+    visibility: visible;
 
-.toast-message {
-    margin: 0;
-    font-size: 1.7rem;
-    line-height: 1.5;
-    font-family: amber;
-    font-weight: 600;
-    color: #3a431b;
-}
+    .toast-box {
+        transform: scale(1);
+    }
 
-.toast-progress {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    height: 4px;
-    width: 100%;
-    background: #873f2b;
-    /* Terracotta accent */
-    transform: scaleX(0);
-    transform-origin: left center;
-}
-
-.toast-overlay.show .toast-progress {
-    animation: toastTimer 5s linear forwards;
+    .toast-progress {
+        animation: toastTimer 5s linear forwards;
+    }
 }
 
 @keyframes toastTimer {
