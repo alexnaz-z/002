@@ -1403,17 +1403,20 @@ h1 span {
         color: #ffffff;
         transition: transform 0.3s ease;
     }
-}
 
-/* Top gradient layer (visible by default) */
-.postcard-form button::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(45deg, #242817, #6f6e40);
-    opacity: 1;
-    z-index: -1;
-    transition: opacity 0.3s ease;
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(45deg, #242817, #6f6e40);
+        opacity: 1;
+        z-index: -1;
+        transition: opacity 0.3s ease;
+    }
+
+    &:active {
+        transform: scale(0.95);
+    }
 }
 
 /* Hover state */
@@ -1436,9 +1439,7 @@ h1 span {
     }
 }
 
-.postcard-form button:active {
-    transform: scale(0.95);
-}
+
 
 /* TOAST - POSTCARD FORM */
 .toast-overlay {
@@ -1449,8 +1450,8 @@ h1 span {
     justify-content: center;
     background: rgba(0, 0, 0, 0.35);
     backdrop-filter: blur(4px);
-    /* opacity: 0;
-    visibility: hidden; */
+    opacity: 0;
+    visibility: hidden;
     transition: opacity 0.25s ease, visibility 0.25s ease;
     z-index: 9999;
 
