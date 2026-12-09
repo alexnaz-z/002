@@ -515,11 +515,11 @@ nav a {
 
     i {
         margin-left: 6px;
-        font-weight: light;
+        font-weight: 100;
         font-size: 0.60em;
 
         display: inline-block;
-        transform: translateY(-2px) translateX(2px) rotate(-40deg) scale(1.6);
+        transform: translateY(-2.5px) translateX(4px) rotate(-40deg) scale(2.0);
         transition: transform 0.3s ease;
     }
 
@@ -543,7 +543,7 @@ nav a {
         }
 
         &:hover i {
-            transform: translateY(-2px) translateX(2px) rotate(0deg) scale(1.6);;
+            transform: translateY(-2.0px) translateX(4px) rotate(0deg) scale(2.0);;
         }
 
         &:hover::before {
