@@ -139,7 +139,7 @@ nav a {
 /* Shared base & span styles for both navbars */
 :is(nav, .mobile-overlay) ul li a {
     color: #a1a1a1;
-    font-size: 0.7rem;
+    font-size: 0.75rem;
     text-decoration: none;
     transition: color 0.3s ease;
     padding-inline: 2px;
@@ -167,7 +167,7 @@ nav a {
         transition: transform 0.3s ease, color 0.3s ease;
         text-decoration: none;
         margin-left: 0.4rem;
-        font-size: 0.8rem;
+        font-size: 0.85rem;
     }
 }
 
@@ -370,7 +370,7 @@ nav a {
     margin: 0;
     padding: 25px 20px;
 
-    border-radius:40px 10px 10px 10px;
+    border-radius: 40px 10px 10px 10px;
     border: 1px solid rgba(33, 34, 34, 0.855);
     z-index: 104;
 
@@ -1543,6 +1543,12 @@ nav a {
             color: #242817;
         }
 
+        @media (hover: hover) and (pointer: fine) {
+            &:hover {
+                color: #9d825d;
+            }
+        }
+
         &:active {
             color: #242817;
         }
@@ -1551,7 +1557,6 @@ nav a {
     @media (hover: hover) and (pointer: fine) {
         &:hover {
             transform: scale(1.10);
-            color: #9d825d;
         }
     }
 
@@ -1643,6 +1648,7 @@ footer {
         i:last-child {
             font-size: 11px;
             transition: transform 0.3s ease;
+            transform: scale(1.1) translateY(-1px);
         }
 
         @media (hover: hover) and (pointer: fine) {
@@ -1651,7 +1657,7 @@ footer {
             }
 
             &:hover i:last-child {
-                transform: translate(3px, -3px);
+                transform: scale(1.1) translate(3px, -4px);
             }
         }
 
