@@ -543,7 +543,7 @@ nav a {
         }
 
         &:hover i {
-            transform: translateY(-2px) translateX(2px) rotate(0deg) scale(2);
+            transform: translateY(-2px) translateX(6px) rotate(0deg) scale(2) ;
             /* font-weight: bold; */
         }
 
