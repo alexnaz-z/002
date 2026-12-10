@@ -487,20 +487,22 @@ nav a {
         font-family: "Lexend";
     }
 
-    h1 {
+    /* h1 {
         color: #fdca94d4;
-        font-family: "Amarante";
+        font-family: "Amarante"; */
         /* font-size: clamp(45px, 5vw, 78px); */
-        font-size: clamp(2.8rem, 6.7vw, 4.8rem);
-        line-height: 1.1;
+        /* font-size: clamp(2.8rem, 6.7vw, 4.8rem);
+        line-height: 1.1; */
         /* text-shadow: 6px 10px 16px rgba(27, 27, 27, 0.127); */
-        margin-bottom: 25px;
+        /* margin-bottom: 25px;
 
         span {
             color: #faebda;
             letter-spacing: 0.05em;
         }
-    }
+    } */
+
+    
 
     .description {
         color: #dfc7b8;
@@ -514,6 +516,46 @@ nav a {
         border-top: 1px solid #876c4f;
     }
 }
+
+
+
+h1.hero-heading {
+        color: #fdca94d4;
+        font-family: "Amarante";
+        font-size: clamp(2.8rem, 6.7vw, 4.8rem);
+        line-height: 1.1;
+        margin-bottom: 25px;
+
+        .word {
+            display: inline-block;
+        }
+
+        .name-word {
+            color: #faebda;
+            letter-spacing: 0.05em;
+        }
+
+        &.hero-anim-play .word {
+            animation-name: heroLineSlideUp;
+            animation-duration: 1.65s;
+            animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+            animation-delay: var(--line-delay, 0s);
+            animation-fill-mode: both;
+            will-change: transform, opacity;
+        }
+    }
+
+    @keyframes heroLineSlideUp {
+        0% {
+            opacity: 0;
+            transform: translateY(26px);
+        }
+
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
 
 
 /* ========================================
