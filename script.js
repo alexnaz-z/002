@@ -281,3 +281,53 @@ resumeBtn.addEventListener("click", (e) => {
         }
     });
 })();
+
+
+
+
+
+(() => {
+    function runHeroHeadingAnimation() {
+        const heading = document.querySelector(".hero-heading");
+        if (!heading) return;
+
+        const words = Array.from(heading.querySelectorAll(".word"));
+        if (!words.length) return;
+
+        heading.classList.remove("hero-anim-play");
+        words.forEach((word) => word.style.removeProperty("--line-delay"));
+
+        const lineTops = [];
+        const tolerance = 12;
+
+        words.forEach((word) => {
+            const top = Math.round(word.getBoundingClientRect().top);
+            let lineIndex = lineTops.findIndex((lineTop) => Math.abs(lineTop - top) <= tolerance);
+
+            if (lineIndex === -1) {
+                lineIndex = lineTops.length;
+                lineTops.push(top);
+            }
+
+            // Line 1: 0s delay + 1.65s duration = 1.65s
+            // Line 2: 0.22s delay + 1.65s duration = 2.20s total
+            const delaySeconds = lineIndex === 0 ? 0 : 0.22;
+            word.style.setProperty("--line-delay", `${delaySeconds}s`);
+        });
+
+        void heading.offsetWidth;
+        heading.classList.add("hero-anim-play");
+    }
+
+    if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => {
+            requestAnimationFrame(() => requestAnimationFrame(runHeroHeadingAnimation));
+        });
+    } else if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", () => {
+            requestAnimationFrame(runHeroHeadingAnimation);
+        }, { once: true });
+    } else {
+        requestAnimationFrame(runHeroHeadingAnimation);
+    }
+})();
