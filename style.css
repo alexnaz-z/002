@@ -425,7 +425,6 @@ nav a {
     /* background-color: #873f2b; */
     background: radial-gradient(circle at 50% 50%, #954833, #6d2708);
     /* padding-inline: clamp(0px, 22vw - 100px, 30%); */
-    border-bottom: 2px solid rgb(116, 86, 10);
 }
 
 .hero-container {
@@ -495,7 +494,7 @@ nav a {
             margin-right: 10px;
             /* background: #d4af37; */
             background: linear-gradient(45deg, #cc9900, #824e00);
-            animation: pulse 1.8s cubic-bezier(0, 0, 0.35, 1) infinite;
+            animation: pulse 1.5s cubic-bezier(0, 0, 0.35, 1) infinite;
         }
     }
 
@@ -847,6 +846,60 @@ h1.hero-heading {
 
 
 /* /////////////////////////////////////////////////
+/////////////    MARQUEE SECTION    ///////////////
+//////////////////////////////////////////////// */
+
+#marqueeSection {
+    background-color: rgb(188, 173, 107);
+    border-block: 2px solid rgb(116, 86, 10);
+}
+
+.skills-marquee {
+    width: 100%;
+    overflow: hidden;
+    /* Optional: fades the left and right edges smoothly */
+    -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+    background-color: rgb(244, 226, 150);
+
+    &:hover .skills-track {
+        animation-play-state: paused;
+    }
+
+    .skills-track {
+        display: flex;
+        width: max-content;
+        gap: 1rem;
+        /* Must match padding-right below for a seamless seam */
+        padding-right: 1rem;
+        animation: scrollSkills 40s linear infinite;
+
+        span {
+            white-space: nowrap;
+            padding: 0.6rem 1.2rem;
+            font-family: GeistMono;
+            font-size: 0.8rem;
+            color: #3a431b;
+            font-weight: 600;
+            background-color: rgba(255, 255, 255, 0.03);
+        }
+    }
+}
+
+@keyframes scrollSkills {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        /* Moves halfway (the exact width of the first set) */
+        transform: translateX(-50%);
+    }
+}
+
+
+
+/* /////////////////////////////////////////////////
 //////////////    ABOUT SECTION    ////////////////
 //////////////////////////////////////////////// */
 
@@ -865,6 +918,8 @@ h1.hero-heading {
     position: relative;
     clip-path: inset(0);
 
+    padding-block: 70px;
+    gap: 100px;
 }
 
 #about::before {
@@ -903,7 +958,7 @@ h1.hero-heading {
 ======================================== */
 
 .aboutArea {
-    padding-block: 70px 55px;
+    /* padding-block: 70px 55px; */
     margin-inline: 30px;
     max-width: 1060px;
 
@@ -923,6 +978,7 @@ h1.hero-heading {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
         margin-top: 25px;
+        display: none;
     }
 }
 
@@ -973,11 +1029,9 @@ h1.hero-heading {
 ======================================== */
 
 .projects {
-    padding-block: 55px;
+    /* padding-block: 55px; */
     margin-inline: 30px;
     max-width: 1060px;
-
-    /* background-color: #fff; */
 
     .project-card {
         display: flex;
@@ -989,8 +1043,6 @@ h1.hero-heading {
         border-radius: 12px;
         padding: 20px;
         overflow: hidden;
-
-        /* background-color: #4f3333; */
 
         .project-image {
             flex: 0 0 40%;
@@ -1041,7 +1093,7 @@ h1.hero-heading {
 ======================================== */
 
 .certificates {
-    padding-block: 55px 70px;
+    /* paddingtop: 55px; */
     margin-inline: 30px;
     max-width: 1060px;
 
@@ -1207,12 +1259,16 @@ h1.hero-heading {
 
 @media (max-width: 600px) {
 
+    #about {
+        padding-block: 55px;
+        gap: 70px;
+    }
+
     #about .section-title {
         margin-bottom: 20px;
     }
 
     .aboutArea {
-        padding-block: 45px 35px;
         margin-inline: 15px;
 
         .about-description {
@@ -1236,12 +1292,14 @@ h1.hero-heading {
     }
 
     .projects {
-        padding-block: 35px;
         margin-inline: 15px;
     }
 
+    .ctv {
+        transform: translateY(-1rem);
+    }
+
     .certificates {
-        padding-block: 35px 55px;
         margin-inline: 15px;
 
         .certificates-container {
