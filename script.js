@@ -223,7 +223,7 @@ resumeBtn.addEventListener('mousemove', (e) => {
     gsap.to(resumeBtn, {
         x: (mouseposX - boundingRect.width / 2) * 0.6,
         y: (mouseposY - boundingRect.height / 2) * 0.8,
-        duration: 0.4, //how easy the btn gets pulled
+        duration: 0.2, //how easy the btn gets pulled
         ease: 'power3.out',
     });
 });
