@@ -1,4 +1,3 @@
-
 // EXISTING MENU TOGGLE
 // (Keep this if it controls a DIFFERENT menu element)
 
@@ -186,12 +185,13 @@ mobileLinks.forEach(link => {
 
 
 
-// RESUME TOAST
+// RESUME BUTTON
 
 const resumeBtn = document.getElementById("resumeBtn");
 const toast = document.getElementById("toast");
 let toastTimeout;
 
+// 1. TOAST (Click)
 resumeBtn.addEventListener("click", (e) => {
     e.preventDefault(); // Stops the link from jumping to #about
 
@@ -203,6 +203,60 @@ resumeBtn.addEventListener("click", (e) => {
     toastTimeout = setTimeout(() => {
         toast.classList.remove("show");
     }, 3000); // Hides after 3 seconds
+});
+
+
+// 2. MAGNET HOVER & PRESS SCALE-DOWN (GSAP)
+let boundingRect = resumeBtn.getBoundingClientRect();
+
+const updateRect = () => {
+    boundingRect = resumeBtn.getBoundingClientRect();
+};
+
+window.addEventListener('resize', updateRect);
+resumeBtn.addEventListener('pointerenter', updateRect);
+
+resumeBtn.addEventListener('mousemove', (e) => {
+    const mouseposX = e.clientX - boundingRect.left;
+    const mouseposY = e.clientY - boundingRect.top;
+
+    gsap.to(resumeBtn, {
+        x: (mouseposX - boundingRect.width / 2) * 0.6,
+        y: (mouseposY - boundingRect.height / 2) * 0.8,
+        duration: 0.4, //how easy the btn gets pulled
+        ease: 'power3.out',
+    });
+});
+
+// when user clicks down
+resumeBtn.addEventListener("pointerdown", () => {
+    gsap.to(resumeBtn, {
+        scale: 0.90,
+        duration: 0.15,
+        ease: "power2.out",
+    });
+});
+
+const releasePress = () => {
+    gsap.to(resumeBtn, {
+        scale: 1,
+        duration: 0.45,
+        ease: "elastic.out(1, 0.4)",
+    });
+};
+
+// when user click lifts
+resumeBtn.addEventListener("pointerup", releasePress);
+
+// when mouse leaves button
+resumeBtn.addEventListener("pointerleave", () => {
+    gsap.to(resumeBtn, {
+        x: 0,
+        y: 0,
+        scale: 1,
+        duration: 0.8,
+        ease: "elastic.out(1, 0.3)",
+    });
 });
 
 
@@ -331,3 +385,39 @@ resumeBtn.addEventListener("click", (e) => {
         requestAnimationFrame(runHeroHeadingAnimation);
     }
 })();
+
+
+
+
+// btn magnet
+
+// const resumeBtn = document.querySelector('#resumeBtn');
+// let boundingRect = resumeBtn.getBoundingClientRect();
+
+// window.addEventListener('resize', ()=> {
+//     boundingRect = resumeBtn.getBoundingClientRect();
+// });
+
+// resumeBtn.addEventListener('mousemove', (e) => {
+//     const mouseposX = e.pageX - boundingRect.left;
+//     const mouseposY = e.pageY - boundingRect.top;
+
+//     gsap.to(resumeBtn, {
+//         x: (mouseposX - boundingRect.width / 2) * 0.4,
+//         y: (mouseposY - boundingRect.height / 2) * 0.4,
+//         duration: 0.8,
+//         ease: 'power3.out',
+//     });
+// });
+
+// resumeBtn.addEventListener('mouseleave', () => {
+//     gsap.to(resumeBtn, {
+//         x: 0,
+//         y: 0,
+//         duration: 0.8,
+//         ease: 'elastic.out(1,0.3)'
+//     });
+// });
+
+
+
