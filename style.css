@@ -485,6 +485,18 @@ nav a {
         font-size: clamp(0.7rem, 1vw, 0.8rem);
         margin-bottom: 20px;
         font-family: "Lexend";
+
+        span {
+            display: inline-block;
+            /* Fixes 0x0 size on empty <span> */
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 10px;
+            /* background: #d4af37; */
+            background: linear-gradient(45deg, #cc9900, #824e00);
+            animation: pulse 1.8s cubic-bezier(0, 0, 0.35, 1) infinite;
+        }
     }
 
     /* h1 {
@@ -554,6 +566,16 @@ h1.hero-heading {
     }
 }
 
+@keyframes pulse {
+    from {
+        box-shadow: 0 0 0 0 #d4af37b3;
+    }
+
+    to {
+        /* 4th value (10px) expands the shadow outward like a ripple */
+        box-shadow: 0 0 0 8px #d4af3700;
+    }
+}
 
 /* ========================================
    HERO - CONTACT BTN
@@ -636,7 +658,7 @@ h1.hero-heading {
     align-items: center;
     justify-content: start;
     /* background: #000; */
-    gap: 30px;
+    gap: 25px;
     height: auto;
     width: max-content;
 }
@@ -658,7 +680,8 @@ h1.hero-heading {
     display: inline-block;
     overflow: hidden;
     z-index: 1;
-    transition: transform 0.3s ease, color 0.3s ease, border-color 0.3s ease, filter 0.3s ease;
+    /* Keep 'transform' out of transition so GSAP controls x, y, and scale */
+    transition: color 0.3s ease, border-color 0.3s ease, filter 0.3s ease;
 
     i {
         display: inline-block;
@@ -680,7 +703,6 @@ h1.hero-heading {
         &:hover {
             color: #824e00;
             border-color: #824e00;
-            transform: translateY(-5px);
             text-shadow: none;
         }
 
@@ -690,7 +712,6 @@ h1.hero-heading {
     }
 
     &:active {
-        transform: scale(0.90);
         filter: brightness(0.80);
     }
 }
