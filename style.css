@@ -420,7 +420,7 @@ nav a {
     /* padding-top: 160px;
     padding-bottom: 120px; */
     padding-top: clamp(100px, 9.8vw, 150px);
-    padding-bottom: clamp(50px, 9.8vw, 120px);
+    padding-bottom: clamp(10px, 7.6vw, 120px);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -766,10 +766,10 @@ h1.hero-heading {
 
 @media (max-width: 700px) {
 
-    /* .hero {
-        padding-top: 100px;
-        padding-bottom: 50px;
-    } */
+    .hero {
+        /* padding-top: 100px; */
+        padding-bottom: 70px;
+    }
 
     .hero-container {
         margin-inline: 30px;
