@@ -420,7 +420,7 @@ nav a {
     /* padding-top: 160px;
     padding-bottom: 120px; */
     padding-top: clamp(100px, 9.8vw, 150px);
-    padding-bottom: clamp(10px, 7.6vw, 120px);
+    padding-bottom: clamp(10px, 8vw, 120px);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -883,9 +883,10 @@ h1.hero-heading {
             white-space: nowrap;
             padding: 0.6rem 1.2rem;
             font-family: GeistMono;
-            font-size: 0.8rem;
+            /* font-size: 0.7rem; */
+            font-size: clamp(0.7rem, 1.2vw, 0.8rem);
             color: #3a431b;
-            font-weight: 600;
+            font-weight: 500;
             background-color: rgba(255, 255, 255, 0.03);
         }
     }
