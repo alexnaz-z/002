@@ -528,6 +528,7 @@ nav a {
         font-size: 1rem;
         font-size: clamp(1rem, 1.6vw, 1.12rem);
         border-top: 1px solid #876c4f;
+        text-wrap: pretty;
     }
 }
 
@@ -977,6 +978,7 @@ h1.hero-heading {
         margin-bottom: 10px;
         font-family: "Lexend";
         padding: 0 10px 0 10px;
+        text-wrap: pretty;
     }
 
     .skills-container {
@@ -1087,6 +1089,7 @@ h1.hero-heading {
                 font-weight: 400;
                 line-height: 1.8;
                 font-family: "Lexend";
+                text-wrap: pretty;
 
                 /* background-color: #cf1010; */
             }
@@ -1188,6 +1191,7 @@ h1.hero-heading {
         line-height: 1.7;
         color: #ded9c7;
         font-family: "Lexend";
+        text-wrap: pretty;
     }
 }
 
